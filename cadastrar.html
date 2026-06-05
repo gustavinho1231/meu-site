@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link rel="stylesheet" href="cadastro.css" />
+  </head>
+
+  <body>
+    <div class="catalogo">
+      <div class="blur1"></div>
+      <div class="blur2"></div>
+
+      <div>
+        <div class="topo">
+          <h1>Cadastrar novo produto</h1>
+          <p>Sistema de cadastro de produtos</p>
+        </div>
+
+        <div class="grid">
+          <div class="card-add">
+            <a href="cadastro.html" class="botao-fita">Cadastrar</a>
+
+            <form
+              action="../back/cadastro.php"
+              method="post"
+              class="form-container"
+            >
+
+              <div class="cadastrar-imagem">
+
+                <div
+                  class="imagem-placeholder"
+                  onclick="ativarInputImagem()"
+                >
+                  <img id="previewImagem" />
+
+                  <span id="iconeMais">+</span>
+                </div>
+
+                <div>
+
+                  <input
+                    type="text"
+                    name="imagem"
+                    id="imagem"
+                    placeholder="Cole o link da imagem"
+                    oninput="mostrarPreview()"
+                    
+                  />
+
+                  <input
+                    type="file"
+                    id="arquivoImagem"
+                    accept="image/*"
+                    onchange="mostrarPreviewArquivo()"
+                    hidden
+                  />
+
+                </div>
+
+              </div>
+
+              <div class="conteudo-direito">
+                <div class="informacoes">
+
+                  <div class="input-group">
+                    <input
+                      type="text"
+                      name="nome"
+                      placeholder="Informe o nome do produto"
+                      id="nome"
+                      required
+                    />
+                  </div>
+
+                  <div class="input-group">
+                    <input
+                      type="text"
+                      name="descricao"
+                      placeholder="Informe a descrição do produto"
+                      id="descricao"
+                      required
+                    />
+                  </div>
+
+                  <div class="input-group">
+                    <input
+                      type="number"
+                      step="0.01"
+                      name="preco"
+                      placeholder="Informe o preco do produto Ex: 99.99"
+                      id="preco"
+                      required
+                    />
+                  </div>
+
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn-primary">
+                    Cadastrar
+                  </button>
+
+                  <button
+                    type="button"
+                    class="btn-secondary"
+                    onclick="window.location.href='../index.html'"
+                  >
+                    Voltar
+                  </button>
+                </div>
+              </div>
+
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="cadastrar.js"></script>
+  </body>
+</html>

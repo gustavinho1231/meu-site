@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atualizar Produto</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="atualizar.css">
+</head>
+
+<body>
+
+  <div class="box">
+
+    <h2>Atualizar Produto</h2>
+
+    <form action="../back/atualizar.php" method="post">
+
+      <input type="hidden" name="id" id="idAtualizar">
+
+      <div class="input-group">
+        <label for="imagemAtualizar">Imagem (URL)</label>
+        <input type="text" name="imagem" id="imagemAtualizar" required>
+      </div>
+
+      <div class="input-group">
+        <label for="nomeAtualizar">Nome</label>
+        <input type="text" name="nome" id="nomeAtualizar" required>
+      </div>
+
+      <div class="input-group">
+        <label for="descricaoAtualizar">Descrição</label>
+        <input type="text" name="descricao" id="descricaoAtualizar" required>
+      </div>
+
+      <div class="input-group">
+        <label for="precoAtualizar">Preço</label>
+        <input type="number" step="0.01" name="preco" id="precoAtualizar" required>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit">Atualizar</button>
+
+        <button type="button" onclick="window.location.href='../index.html'">
+          Cancelar
+        </button>
+      </div>
+
+    </form>
+
+  </div>
+
+  <script src="atualizar.js"></script>
+
+</body>
+
+</html>
